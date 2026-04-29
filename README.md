@@ -18,7 +18,7 @@ cd AgHy2CoRec/
 uv run run_edger.py -d redial
 ```
 
-Or download the whole dataset and item/entity/word edger from [here](https://drive.tokisakix.cn/share/EAOsjDMF)
+Or download the whole dataset and item/entity/word edger from [here](https://pan.quark.cn/s/4a54bc7732fa)
 
 Place the dataset in path `AgHy2CoRec/data`.
 
