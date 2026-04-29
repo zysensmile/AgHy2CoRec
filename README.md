@@ -1,5 +1,5 @@
 
-## The datasets can be accessed at the URL below: https://pan.quark.cn/s/4a54bc7732fa
+## Datasets are available at https://pan.quark.cn/s/4a54bc7732fa
 
 ## Python venv
 
